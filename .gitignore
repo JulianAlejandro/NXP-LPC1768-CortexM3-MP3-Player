@@ -1,0 +1,21 @@
+# Carpetas generadas por Keil
+DebugConfig/
+Listings/
+Objects/
+RTE/
+
+# Archivos de usuario específicos
+*.uvguix*
+EventRecorderStub.scvd
+
+# Archivos de compilación
+*.axf
+*.map
+*.dep
+*.crf
+*.d
+*.o
+*.lst
+*.htm
+*.build_log.htm
+*.build_log.*
